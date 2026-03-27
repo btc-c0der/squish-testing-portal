@@ -9,5 +9,5 @@ blinker==1.6.2
 SQLAlchemy==2.0.21
 typing_extensions==4.8.0
 greenlet==2.0.2
-markdown==3.5.1
+markdown==3.8.1
 gunicorn==21.2.0
